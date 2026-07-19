@@ -2,9 +2,9 @@
 
 | Field | Details |
 |---|---|
-| **Intern ID** | *(fill in your Intern ID here)* |
-| **Full Name** | *(fill in your name here)* |
-| **No. of Weeks** | *(fill in duration, e.g. 4 weeks)* |
+| **Intern ID** | *CITS3341* |
+| **Full Name** | *KEERTHANA I* |
+| **No. of Weeks** | *6 WEEKS* |
 | **Project Name** | Hospital Patient Tracker |
 | **Project Scope** | Design a database to manage hospital operations covering patient registration, doctor records, appointment scheduling, diagnosis tracking, and billing/payment status reporting. |
 
